@@ -1855,21 +1855,38 @@ a {
   }
 }
 
+/* Las redes: solo el logo de cada una, en un boton redondo. El nombre va
+   en aria-label (lectores de pantalla) y en title (al pasar el mouse). */
 .redes {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
+  gap: 0.55rem;
   margin-top: 1.2rem;
 }
 .redes a {
-  font-size: 0.82rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  border: 1px solid var(--linea-fuerte);
+  color: var(--tinta);
   text-decoration: none;
-  padding: 0.5rem 0.85rem;
-  border: 1px solid var(--linea);
+  transition: background 0.18s, color 0.18s, border-color 0.18s;
 }
-.redes a:hover {
-  border-color: var(--anil);
-  background: var(--papel-alto);
+.redes svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: currentColor;
+}
+.redes a:hover,
+.redes a:focus-visible {
+  background: var(--dorado);
+  border-color: var(--dorado);
+  color: var(--tinta);
+}
+.mochilon-medios .redes {
+  margin-top: 0.5rem;
 }
 
 .aviso {
@@ -1932,9 +1949,12 @@ a {
 }
 #boca .redes a {
   border-color: rgba(250, 247, 240, 0.3);
+  color: var(--papel-alto);
 }
-#boca .redes a:hover {
-  background: var(--papel-alto);
+#boca .redes a:hover,
+#boca .redes a:focus-visible {
+  background: var(--dorado);
+  border-color: var(--dorado);
   color: var(--tinta);
 }
 #boca .pie {
