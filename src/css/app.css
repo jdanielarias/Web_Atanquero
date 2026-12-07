@@ -25,8 +25,10 @@
   --verde: #2b3a2a;
   --dorado: #d29f3a;
   /* El dorado claro no llega a 3:1 sobre el crema: este, mas hondo, es el
-     que va cuando el dorado es texto sobre fondo claro. */
-  --dorado-texto: #94681a;
+     que va cuando el dorado es texto sobre fondo claro. Da 4.6:1 sobre el
+     fondo mas oscuro (--polvo) y 5.1:1 sobre --papel: pasa AA en texto
+     chico como los kickers. */
+  --dorado-texto: #835c17;
 
   /* Los nombres viejos apuntan a la paleta nueva, para que todo lo que ya
      los usaba (mochilas, experiencias, mapa) cambie solo. */
